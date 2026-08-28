@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <title>YouTube Clone</title>
+        <link
+            rel="stylesheet"
+            href="./style.css"
+        />
+        <script
+            src="./script.js"
+            defer
+        ></script>
+    </head>
+    <body>
+        <header class="header">
+            <div class="left-section">
+                <button
+                    class="menu-btn tooltip-container"
+                    aria-label="Menu"
+                >
+                    <img
+                        class="menu-img"
+                        src="./media/hamburger-menu.svg"
+                        alt="Menu"
+                    />
+                </button>
+                <a
+                    class="logo-link"
+                    href="./index.html"
+                >
+                    <img
+                        class="logo-img"
+                        src="./media/youtube-logo.svg"
+                        alt="YouTube Logo"
+                    />
+                </a>
+            </div>
+
+            <div class="middle-section">
+                <div class="search-container">
+                    <input
+                        class="search-bar"
+                        type="search"
+                        placeholder="Search"
+                        aria-label="Search"
+                    />
+                    <button
+                        class="search-btn tooltip-container"
+                        aria-label="Search"
+                    >
+                        <img
+                            class="search-icon"
+                            src="./media/search.svg"
+                            alt="Search"
+                        />
+                        <span class="tooltip">Search</span>
+                    </button>
+                </div>
+                <button
+                    class="voice-btn tooltip-container"
+                    aria-label="Search with your voice"
+                >
+                    <img
+                        class="voice-icon"
+                        src="./media/voice-search-icon.svg"
+                        alt="Voice Search"
+                    />
+                    <span class="tooltip">Search with your voice</span>
+                </button>
+            </div>
+
+            <div class="right-section">
+                <button
+                    class="icon-btn tooltip-container"
+                    aria-label="Create"
+                >
+                    <img
+                        src="./media/upload.svg"
+                        alt="Upload"
+                    />
+                    <span class="tooltip">Create</span>
+                </button>
+                <button
+                    class="icon-btn apps-btn tooltip-container"
+                    aria-label="YouTube apps"
+                >
+                    <img
+                        src="./media/youtube-apps.svg"
+                        alt="Apps"
+                    />
+                    <span class="tooltip">YouTube apps</span>
+                </button>
+                <button
+                    class="icon-btn bell-btn tooltip-container"
+                    aria-label="Notifications"
+                >
+                    <img
+                        src="./media/notifications.svg"
+                        alt="Notifications"
+                    />
+                    <span
+                        class="notification-count"
+                        id="notif-badge"
+                        >10</span
+                    >
+                    <span class="tooltip">Notifications</span>
+                </button>
+                <button
+                    class="profile-btn tooltip-container"
+                    aria-label="Account"
+                >
+                    <img
+                        class="profile-img"
+                        src="./media/my-channel.jpeg"
+                        alt="Profile"
+                    />
+                    <span class="tooltip">Account</span>
+                </button>
+            </div>
+
+            <!-- Notifications Dropdown -->
+            <div
+                class="notifications-dropdown hidden"
+                id="notifications-dropdown"
+            >
+                <div class="notifications-header">
+                    <h3>Notifications</h3>
+                </div>
+                <div class="notifications-list">
+                    <div class="notification-item">
+                        <img
+                            src="./media/channel-1.jpeg"
+                            alt="Channel"
+                            class="notification-avatar"
+                        />
+                        <div class="notification-content">
+                            <p>
+                                <strong>Marques Brownlee</strong> uploaded:
+                                Talking Tech and AI with Google CEO Sundar
+                                Pichai!
+                            </p>
+                            <span class="notification-time">2 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <img
+                            src="./media/channel-2.jpeg"
+                            alt="Channel"
+                            class="notification-avatar"
+                        />
+                        <div class="notification-content">
+                            <p>
+                                <strong>Markiplier</strong> is live now: Playing
+                                scary games in the dark
+                            </p>
+                            <span class="notification-time">5 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <img
+                            src="./media/channel-3.jpeg"
+                            alt="Channel"
+                            class="notification-avatar"
+                        />
+                        <div class="notification-content">
+                            <p>
+                                <strong>SSSniperWolf</strong> replied to your
+                                comment: "Haha exactly!"
+                            </p>
+                            <span class="notification-time">1 day ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <nav
+            class="sidebar"
+            id="sidebar"
+        >
+            <button class="sidebar-btn">
+                <img
+                    src="./media/home.svg"
+                    alt="Home"
+                />
+                <span>Home</span>
+            </button>
+            <button class="sidebar-btn">
+                <img
+                    src="./media/explore.svg"
+                    alt="Explore"
+                />
+                <span>Explore</span>
+            </button>
+            <button class="sidebar-btn">
+                <img
+                    src="./media/subscriptions.svg"
+                    alt="Subscriptions"
+                />
+                <span>Subscriptions</span>
+            </button>
+            <button class="sidebar-btn">
+                <img
+                    src="./media/originals.svg"
+                    alt="Originals"
+                />
+                <span>Originals</span>
+            </button>
+            <button class="sidebar-btn">
+                <img
+                    src="./media/youtube-music.svg"
+                    alt="YouTube Music"
+                />
+                <span>YouTube Music</span>
+            </button>
+            <button class="sidebar-btn">
+                <img
+                    src="./media/library.svg"
+                    alt="Library"
+                />
+                <span>Library</span>
+            </button>
+        </nav>
+
+        <main
+            class="main-content"
+            id="main-content"
+        >
+            <div
+                class="video-container-grid"
+                id="video-grid"
+            >
+                <!-- Dynamically populated by script.js -->
+            </div>
+        </main>
+    </body>
+</html>
